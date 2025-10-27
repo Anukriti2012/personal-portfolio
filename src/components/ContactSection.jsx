@@ -47,10 +47,10 @@ export const ContactSection = () => {
                 <div>
                   <h4 className="font-medium">Email</h4>
                   <a
-                    href="mailto:anukritisati@gmail.com"
+                    href="mailto:abc@gmail.com"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    anukritisati@gmail.com
+                    abc@gmail.com
                   </a>
                 </div>
               </div>
@@ -62,10 +62,10 @@ export const ContactSection = () => {
                 <div>
                   <h4 className="font-medium">Phone</h4>
                   <a
-                    href="tel:+917037499886"
+                    href="tel:+911234567890"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    +91 7037499886
+                    +91-1234567890
                   </a>
                 </div>
               </div>
